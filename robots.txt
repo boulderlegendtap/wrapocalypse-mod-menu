@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://boulderlegendtap.github.io/wrapocalypse-mod-menu/sitemap.xml
